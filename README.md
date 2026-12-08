@@ -14,16 +14,24 @@ The implementation preserves the supplied training procedure. The first TCN fits
 
 ## Installation
 
-Two Python environments support the legacy Keras checkpoints and the PyTorch/Keras 3 comparison models.
+Create and activate the main environment, then install the dependencies from the repository root.
 
 ~~~bash
-python3.10 -m venv .venv-tf
-.venv-tf/bin/python -m pip install -r requirements-tf.txt
-python3.12 -m venv .venv-torch
-.venv-torch/bin/python -m pip install -r requirements-torch.txt
+conda create -n hst-refnet python=3.12 -y
+conda activate hst-refnet
+pip install -r requirements.txt
 ~~~
 
-For CUDA inference, install the matching PyTorch 2.5.1 CUDA wheel in the torch environment. The locally observed package versions are recorded under [environment](environment). Requirement files specify compatible installation versions and are separate from that observed-environment record.
+The TCN checkpoints use TensorFlow 2.12. Create its environment once, then return to the main environment.
+
+~~~bash
+conda create -n hst-refnet-tf python=3.10 -y
+conda activate hst-refnet-tf
+pip install -r requirements-tf.txt
+conda activate hst-refnet
+~~~
+
+The reproduction command finds the hst-refnet-tf Conda environment automatically. Observed package versions are recorded under [environment](environment).
 
 ## Data and pretrained models
 
@@ -38,10 +46,11 @@ Datasets and trained checkpoints are distributed as versioned [release artifacts
 After installation, run one command from the repository root.
 
 ~~~bash
-.venv-torch/bin/python reproduce.py
+conda activate hst-refnet
+python reproduce.py
 ~~~
 
-The runner finds .venv-tf/bin/python automatically. Existing environments can be supplied in the same command.
+The runner uses hst-refnet for PyTorch/Keras 3 and finds hst-refnet-tf for TensorFlow 2.12. Other environment paths can also be supplied.
 
 ~~~bash
 python reproduce.py --tf-python /path/to/tensorflow-env/bin/python --torch-python /path/to/torch-env/bin/python
@@ -54,13 +63,15 @@ Every result table is calculated from checkpoint predictions. The metric and sta
 ## Train the proposed model from scratch
 
 ~~~bash
-.venv-tf/bin/python train.py --output training_runs/HST-RefNet
+conda activate hst-refnet-tf
+python train.py --output training_runs/HST-RefNet
 ~~~
 
 This initializes both TCN stages, trains using the supplied fixed configurations, selects their checkpoints by validation loss, and fits the calibrator on training data. Weather windows stream in batches. The default budget is 1000 epochs per stage with patience 10. Options include --epochs, --patience, --batch-size, and --seed. The output folder must be empty, protecting supplied checkpoints. Training checkpoints are saved in the specified output folder.
 
 ~~~bash
-.venv-tf/bin/python predict.py --checkpoint-dir training_runs/HST-RefNet
+conda activate hst-refnet-tf
+python predict.py --checkpoint-dir training_runs/HST-RefNet
 ~~~
 
 Omit --checkpoint-dir for inference from the included proposed-model checkpoints. Comparison-model inference is provided through reproduce.py. No baseline-training command is required.
@@ -129,7 +140,7 @@ The first command verifies trained-state hashes and data-file sizes. The second 
 ## Comparison-model inference only
 
 ~~~bash
-.venv-tf/bin/python verification/infer_comparisons.py --backend keras
-.venv-torch/bin/python verification/infer_comparisons.py --backend torch
-.venv-torch/bin/python verification/infer_lstm_keras3.py
+conda run -n hst-refnet-tf python verification/infer_comparisons.py --backend keras
+conda run -n hst-refnet python verification/infer_comparisons.py --backend torch
+conda run -n hst-refnet python verification/infer_lstm_keras3.py
 ~~~

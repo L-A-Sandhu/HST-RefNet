@@ -18,7 +18,7 @@ def run(label,exe,script,extra=()):
  if p.returncode:
   print((logs/(label+'.log')).read_text()[-6000:]);raise SystemExit(p.returncode)
 if (R/'models/hst_refnet.py').exists():
- candidates=[R/'.venv-tf/bin/python',Path(sys.prefix)/'envs/tflow_2.12/bin/python']
+ candidates=[Path(sys.prefix).parent/'hst-refnet-tf/bin/python',R/'.venv-tf/bin/python',Path(sys.prefix)/'envs/tflow_2.12/bin/python']
  tf=a.tf_python or next((str(x) for x in candidates if x.exists()),a.torch_python)
  run('proposed',tf,'verification/reproduce.py')
  run('keras_comparisons',tf,'verification/infer_comparisons.py',['--backend','keras'])
