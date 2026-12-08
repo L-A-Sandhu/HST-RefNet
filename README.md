@@ -37,7 +37,7 @@ The reproduction command finds the hst-refnet-tf Conda environment automatically
 
 The **data/** folder contains normalized chronological train, validation, and test arrays and scaling_stats.json. Weather arrays retain masked cells outside the country. Sequence baselines average weather fields with nanmean before sanitizing missing values. The TCN stages flatten weather grids and concatenate historical load.
 
-**Experiments/HST-RefNet/** contains both TCN checkpoints and configurations. **checkpoints/calibrator/** contains fitted random-feature and output weights. **comparison_models/** contains checkpoints, configurations, and expected inference arrays for 14 comparison settings. These include S-Mamba, TimeXer, iTransformer, recurrent, convolutional, and decomposition models. LM denotes load plus meteorology and LO denotes load only. S-Mamba and TimeXer use the supplied validation-selected continuation checkpoints.
+**Experiments/HST-RefNet/** contains both TCN checkpoints and configurations. **checkpoints/calibrator/** contains fitted random-feature and output weights. **comparison_models/** contains checkpoints, configurations, and expected inference arrays for 14 comparison settings. These include S-Mamba, TimeXer, iTransformer, recurrent, convolutional, and decomposition models. LM denotes load plus meteorology and LO denotes load only.
 
 Datasets and trained checkpoints are distributed as versioned [release artifacts](https://github.com/L-A-Sandhu/HST-RefNet/releases/tag/v1.0.0). The training, prediction, and reproduction commands download and restore them automatically when required. For private repository access, install GitHub CLI and run gh auth login first. Download checksums are recorded in release_artifacts.json.
 
