@@ -1,0 +1,9 @@
+{
+  "num_dilations": 4,
+  "kernel_size": 3,
+  "tcn_activation": "relu",
+  "dropout_rate": 0.28097909528126735,
+  "use_skip_connections": false,
+  "dense_units": 195,
+  "dense_activation": "relu"
+}

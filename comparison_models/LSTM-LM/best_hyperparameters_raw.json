@@ -1,0 +1,17 @@
+{
+  "num_layers": 7,
+  "units_l0": 82,
+  "act_l0": "tanh",
+  "units_l1": 137,
+  "act_l1": "sigmoid",
+  "units_l2": 31,
+  "act_l2": "sigmoid",
+  "units_l3": 79,
+  "act_l3": "relu",
+  "units_l4": 42,
+  "act_l4": "tanh",
+  "units_l5": 105,
+  "act_l5": "relu",
+  "units_l6": 59,
+  "act_l6": "sigmoid"
+}

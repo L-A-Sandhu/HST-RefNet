@@ -1,0 +1,6 @@
+{
+  "cnn_filters": 22,
+  "bilstm_units": 56,
+  "learning_rate": 0.00808914549052276,
+  "epochs": 12
+}

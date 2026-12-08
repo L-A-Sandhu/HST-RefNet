@@ -1,0 +1,12 @@
+{
+  "hyperparameters": {
+    "num_units": 8,
+    "activation": "radbas",
+    "lambda_": 0.19421184335966626,
+    "Lmax": 5
+  },
+  "deep_boosting": 0.9,
+  "seed": 42,
+  "origin": "new fit with fixed original hyperparameters",
+  "TCN_outputs_source": "/media/lasandhu/09462a80-fecb-4972-abbe-435b47b48b8d/IZAZ_Thesis/Reproducibility/HST-RefNet/Experiments/HST-RefNet"
+}

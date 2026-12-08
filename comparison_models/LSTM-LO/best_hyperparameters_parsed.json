@@ -1,0 +1,13 @@
+{
+  "num_layers": 3,
+  "units_list": [
+    62,
+    92,
+    97
+  ],
+  "activations": [
+    "relu",
+    "relu",
+    "sigmoid"
+  ]
+}

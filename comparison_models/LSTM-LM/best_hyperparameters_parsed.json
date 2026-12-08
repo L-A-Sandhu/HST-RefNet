@@ -1,0 +1,21 @@
+{
+  "num_layers": 7,
+  "units_list": [
+    82,
+    137,
+    31,
+    79,
+    42,
+    105,
+    59
+  ],
+  "activations": [
+    "tanh",
+    "sigmoid",
+    "sigmoid",
+    "relu",
+    "tanh",
+    "relu",
+    "sigmoid"
+  ]
+}

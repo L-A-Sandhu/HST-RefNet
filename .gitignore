@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv*/
+outputs/
+training_runs/
+generated/
+generated_verified/
+verification/*.npy
+verification/report.json
+*.log
+
+# Versioned binary artifacts are distributed through GitHub Releases.
+*.npy
+*.npz
+*.h5
+*.pth
+*.pt
+*.pkl
+*.onnx
+*.download

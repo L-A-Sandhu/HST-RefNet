@@ -1,0 +1,16 @@
+[
+  "CORESTL-LM",
+  "ConvLSTM-LM",
+  "EMD-SE-LO",
+  "IDBO-CNN-BiLSTM",
+  "LSTM-LM",
+  "LSTM-LO",
+  "TCN-LM",
+  "TCN-LO",
+  "VMD-BiLSTM-LO",
+  "iTransformer-LO",
+  "S-Mamba-LM",
+  "S-Mamba-LO",
+  "TimeXer-LM",
+  "TimeXer-LO"
+]

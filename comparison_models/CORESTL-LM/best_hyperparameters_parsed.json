@@ -1,0 +1,9 @@
+{
+  "base_filters": 8,
+  "se_filters": 8,
+  "se_depth": 1,
+  "se_reduction": 4,
+  "lstm_units": 64,
+  "dense_units": 32,
+  "dropout_rate": 0.27763194325486734
+}

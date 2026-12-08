@@ -1,0 +1,11 @@
+{
+  "model": "S-Mamba-LM",
+  "selection": "minimum validation MSE",
+  "training": {
+    "initial_validation_MSE": 0.05819072244832149,
+    "best_validation_MSE": 0.05587760946498467,
+    "best_epoch": 10,
+    "epochs": 25,
+    "seconds": 124.24035501480103
+  }
+}

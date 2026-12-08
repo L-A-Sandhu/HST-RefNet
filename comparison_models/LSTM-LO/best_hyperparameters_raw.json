@@ -1,0 +1,9 @@
+{
+  "num_layers": 3,
+  "units_l0": 62,
+  "act_l0": "relu",
+  "units_l1": 92,
+  "act_l1": "relu",
+  "units_l2": 97,
+  "act_l2": "sigmoid"
+}

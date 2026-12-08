@@ -1,0 +1,9 @@
+{
+  "num_dilations": 5,
+  "kernel_size": 8,
+  "tcn_activation": "tanh",
+  "dropout_rate": 0.164711636336911,
+  "use_skip_connections": true,
+  "dense_units": 56,
+  "dense_activation": "sigmoid"
+}

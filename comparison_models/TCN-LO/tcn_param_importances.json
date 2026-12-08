@@ -1,0 +1,9 @@
+{
+  "dropout_rate": 0.288028153875551,
+  "tcn_activation": 0.25012897168453097,
+  "kernel_size": 0.19746860373551348,
+  "dense_units": 0.10162346911366353,
+  "num_dilations": 0.09311705198749444,
+  "dense_activation": 0.04699809681268971,
+  "use_skip_connections": 0.022635652790557056
+}

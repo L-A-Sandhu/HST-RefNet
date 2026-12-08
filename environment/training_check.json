@@ -1,0 +1,7 @@
+{
+  "training_smoke_passed": true,
+  "fresh_checkpoint_inference_passed": true,
+  "maximum_forecast_difference_MW": 0.0,
+  "scope": "one epoch on small subsets, not paper performance",
+  "inference_device": "CPU"
+}

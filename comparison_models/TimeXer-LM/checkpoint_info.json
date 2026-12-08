@@ -1,0 +1,11 @@
+{
+  "model": "TimeXer-LM",
+  "selection": "minimum validation MSE",
+  "training": {
+    "initial_validation_MSE": 0.06479225579935771,
+    "best_validation_MSE": 0.056974560308914915,
+    "best_epoch": 7,
+    "epochs": 22,
+    "seconds": 73.53767538070679
+  }
+}

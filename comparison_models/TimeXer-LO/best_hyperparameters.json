@@ -1,0 +1,9 @@
+{
+  "patch_len": 16,
+  "d_model": 128,
+  "n_heads": 4,
+  "e_layers": 2,
+  "d_ff_ratio": 4,
+  "dropout": 0.1,
+  "lr": 0.0009992139012681108
+}

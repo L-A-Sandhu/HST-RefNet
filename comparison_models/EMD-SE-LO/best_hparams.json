@@ -1,0 +1,7 @@
+{
+  "linear_units": 32,
+  "nonlinear_units": 32,
+  "global_units": 128,
+  "dropout": 0.3,
+  "batch_size": 64
+}

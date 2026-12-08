@@ -1,0 +1,336 @@
+{
+  "repository": "L-A-Sandhu/HST-RefNet",
+  "tag": "v1.0.0",
+  "assets": [
+    {
+      "name": "HST-RefNet-artifacts.tar.gz.part001",
+      "bytes": 1073741824,
+      "sha256": "a646f28e7700088b7970580838bb0a717be23ef6f216a9dd74dfa13958ccbe9a"
+    },
+    {
+      "name": "HST-RefNet-artifacts.tar.gz.part002",
+      "bytes": 1073741824,
+      "sha256": "ac8ea750683ab56b2403d66fd978df37421228ae9eec50eaabacb05a9892975b"
+    },
+    {
+      "name": "HST-RefNet-artifacts.tar.gz.part003",
+      "bytes": 537810824,
+      "sha256": "a4aae19c2365e71061e701d1775e13491fff8b350b26988f14b4abe53abab554"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/X_feat_test_T48_K6_S6.npy",
+      "bytes": 463636352
+    },
+    {
+      "path": "data/X_feat_train_T48_K6_S6.npy",
+      "bytes": 3743366528
+    },
+    {
+      "path": "data/X_feat_val_T48_K6_S6.npy",
+      "bytes": 463636352
+    },
+    {
+      "path": "data/X_load_test_T48_K6_S6.npy",
+      "bytes": 148160
+    },
+    {
+      "path": "data/X_load_train_T48_K6_S6.npy",
+      "bytes": 1195328
+    },
+    {
+      "path": "data/X_load_val_T48_K6_S6.npy",
+      "bytes": 148160
+    },
+    {
+      "path": "data/X_top3meteo_Zscore_lat_lon_feat_time.npy",
+      "bytes": 585709184
+    },
+    {
+      "path": "data/Y_load_Zscore_time.npy",
+      "bytes": 187136
+    },
+    {
+      "path": "data/Y_load_test_T48_K6_S6.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "data/Y_load_train_T48_K6_S6.npy",
+      "bytes": 149528
+    },
+    {
+      "path": "data/Y_load_val_T48_K6_S6.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/CORESTL-LM/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/CORESTL-LM/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/CORESTL-LM/best_cnn_se_convlstm_lstm_model_single.h5",
+      "bytes": 1231064
+    },
+    {
+      "path": "comparison_models/CORESTL-LM/cnn_se_convlstm_lstm_single.onnx",
+      "bytes": 520173
+    },
+    {
+      "path": "comparison_models/ConvLSTM-LM/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/ConvLSTM-LM/Y_pred_test_norm.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/ConvLSTM-LM/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/ConvLSTM-LM/best_convlstm_fusion.h5",
+      "bytes": 631504
+    },
+    {
+      "path": "comparison_models/EMD-SE-LO/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/EMD-SE-LO/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/EMD-SE-LO/global_gru_best.h5",
+      "bytes": 219824
+    },
+    {
+      "path": "comparison_models/EMD-SE-LO/linear_gru_best.h5",
+      "bytes": 29264
+    },
+    {
+      "path": "comparison_models/EMD-SE-LO/meta_weights.npy",
+      "bytes": 224
+    },
+    {
+      "path": "comparison_models/EMD-SE-LO/nonlinear_gru_best.h5",
+      "bytes": 29224
+    },
+    {
+      "path": "comparison_models/IDBO-CNN-BiLSTM/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/IDBO-CNN-BiLSTM/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/IDBO-CNN-BiLSTM/best_idbo_cnn_bilstm_model.h5",
+      "bytes": 559344
+    },
+    {
+      "path": "comparison_models/LSTM-LM/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/LSTM-LM/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/LSTM-LM/best_lstm_model.h5",
+      "bytes": 16323392
+    },
+    {
+      "path": "comparison_models/LSTM-LM/best_lstm_model.onnx",
+      "bytes": 5464868
+    },
+    {
+      "path": "comparison_models/LSTM-LO/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/LSTM-LO/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/LSTM-LO/best_lstm_model.h5",
+      "bytes": 1822320
+    },
+    {
+      "path": "comparison_models/S-Mamba-LM/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/S-Mamba-LM/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/S-Mamba-LM/best_model.pth",
+      "bytes": 1424226
+    },
+    {
+      "path": "comparison_models/S-Mamba-LO/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/S-Mamba-LO/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/S-Mamba-LO/best_model.pth",
+      "bytes": 895522
+    },
+    {
+      "path": "comparison_models/TCN-LM/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/TCN-LM/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/TCN-LM/best_tcn_model.h5",
+      "bytes": 10920592
+    },
+    {
+      "path": "comparison_models/TCN-LO/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/TCN-LO/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/TCN-LO/best_tcn_model.h5",
+      "bytes": 3705856
+    },
+    {
+      "path": "comparison_models/TimeXer-LM/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/TimeXer-LM/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/TimeXer-LM/best_model.pth",
+      "bytes": 4292322
+    },
+    {
+      "path": "comparison_models/TimeXer-LO/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/TimeXer-LO/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/TimeXer-LO/best_model.pth",
+      "bytes": 2671842
+    },
+    {
+      "path": "comparison_models/VMD-BiLSTM-LO/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/VMD-BiLSTM-LO/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/VMD-BiLSTM-LO/best_imf_1.h5",
+      "bytes": 1041152
+    },
+    {
+      "path": "comparison_models/VMD-BiLSTM-LO/best_imf_2.h5",
+      "bytes": 1041152
+    },
+    {
+      "path": "comparison_models/VMD-BiLSTM-LO/best_imf_3.h5",
+      "bytes": 1041152
+    },
+    {
+      "path": "comparison_models/iTransformer-LO/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/iTransformer-LO/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "comparison_models/iTransformer-LO/best_itransformer_load_only.onnx",
+      "bytes": 8618986
+    },
+    {
+      "path": "comparison_models/iTransformer-LO/best_itransformer_load_only.pth",
+      "bytes": 8574670
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_hat1_test_norm.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_hat1_train_norm.npy",
+      "bytes": 149528
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_hat1_val_norm.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_hat2_test_norm.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_hat2_train_norm.npy",
+      "bytes": 149528
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_hat2_val_norm.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_hat_adapt_test_norm.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_hat_mse_test_norm.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_pred_test_norm.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "Experiments/HST-RefNet/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "Experiments/HST-RefNet/best_tcn1_model.h5",
+      "bytes": 8209488
+    },
+    {
+      "path": "Experiments/HST-RefNet/best_tcn2_model.h5",
+      "bytes": 19021560
+    },
+    {
+      "path": "checkpoints/calibrator/Y_pred_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "checkpoints/calibrator/Y_true_test.npy",
+      "bytes": 18632
+    },
+    {
+      "path": "checkpoints/calibrator/fitted_calibrator.npz",
+      "bytes": 21148
+    }
+  ],
+  "format": "tar.gz multipart stream"
+}

@@ -1,0 +1,13 @@
+{
+  "T": 48,
+  "K": 6,
+  "max_imfs": null,
+  "linear_units_init": 32,
+  "nonlinear_units_init": 32,
+  "global_units_init": 32,
+  "dropout_init": 0.2,
+  "batch_size_init": 64,
+  "epochs_final": 500,
+  "patience_final": 10,
+  "use_global_branch": true
+}

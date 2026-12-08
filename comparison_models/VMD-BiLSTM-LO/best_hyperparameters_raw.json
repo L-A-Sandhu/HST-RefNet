@@ -1,0 +1,22 @@
+{
+  "vmd": {
+    "num_modes": 3,
+    "alpha": 10.0,
+    "tau": 0.0,
+    "dc": 0,
+    "init": 1,
+    "tol": 1e-07
+  },
+  "bilstm": {
+    "lr": 0.008858612384868198,
+    "weight_decay": 0.00015513565631489095,
+    "hidden_units": 100,
+    "batch_size": 16
+  },
+  "horizon_K": 6,
+  "fast_dev": false,
+  "max_windows_train": null,
+  "max_windows_val": null,
+  "max_windows_test": null,
+  "entropy_downsample": 2
+}

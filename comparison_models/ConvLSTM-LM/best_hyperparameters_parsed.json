@@ -1,0 +1,12 @@
+{
+  "conv_filters": 34,
+  "kernel_size": 2,
+  "conv_activation": "tanh",
+  "dropout": 0.013507414226240713,
+  "recurrent_dropout": 0.09616776046084882,
+  "use_layernorm": true,
+  "grid_dense_units": 104,
+  "load_dense_units": 19,
+  "fusion_dense_units": 176,
+  "dense_activation": "tanh"
+}
